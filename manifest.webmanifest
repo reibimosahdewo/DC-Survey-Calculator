@@ -1,0 +1,18 @@
+{
+  "name": "DC Survey Calculator - Circle 3D Best-Fit",
+  "short_name": "DC Circle 3D",
+  "description": "Offline Circle 3D Best-Fit and local coordinate OCR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f6f1",
+  "theme_color": "#347a50",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
